@@ -15,14 +15,14 @@ Incremental game ini ditargetkan pada orang yang menyukai permainan clicker atau
 ## 1.2 Project Scope
 Pada Incremental Game ini akan diimplementasikan fitur-fitur sebagai berikut:
 
-* Mendapat gold dari tap mouse / touch
-* Mendapat gold pasif
-* Visualisasi text gold yang didapat dari tap
-* Menampilkan resource pada interface
-* Animasi coin
-* Upgrade & unlock resource
-* Load save progress secara local
-* Load save progress dan analytics dengan cloud
+>  Mendapat gold dari tap mouse / touch
+>  Mendapat gold pasif
+>  Visualisasi text gold yang didapat dari tap
+>  Menampilkan resource pada interface
+>  Animasi coin
+>  Upgrade & unlock resource
+>  Load save progress secara local
+>  Load save progress dan analytics dengan cloud
 
 # 2. Technical Overview
 ## 2.1 Target System Requirements
@@ -50,7 +50,7 @@ Game ini akan dibuat menggunakan game engine Unity dengan workspace 2D. Sehingga
 # 3. Technical Feature
 ## 3.1 Mendapat gold dari tap mouse / touch
 Pada game, player bisa mendapatkan gold dari mentap layar, dan gold dihitung berdasarkan resource output yang terunlock.
-### * 3.1.1 Solution 1
+### >  3.1.1 Solution 1
 Area tap akan dibuat dalam bentuk UI dengan area yang stretch dan mengimplement interface IPointerDownHandler pada classnya. Setelah itu melakukan perhitungan gold pada output resource yang ada.
 ### * 3.1.2 Solution 2
 Area tap dibuat dalam bentuk GameObject dengan memasang collider dan menggunakan fungsi OnMouseDown pada classnya. Setelah itu melakukan perhitungan gold pada output resource yang ada.
