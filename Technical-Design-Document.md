@@ -14,15 +14,14 @@ Incremental game adalah sebuah game clicker incremental, dimana player dibisa me
 Incremental game ini ditargetkan pada orang yang menyukai permainan clicker atau idle game yang dapat dimainkan pada saat istirahat aktivitas maupun pada saat bersamaan dengan aktivitas lainnya. Tujuan utama atau objective dari game ini adalah untuk mendapatkan gold sebanyak-banyaknya, dengan meng-upgrade dan unlock resource-resource yang telah disediakan. Pemain dapat melakukan tap pada layarnya untuk mendapatkan gold, serta mendapatkannya secara pasif setiap detiknya dari 10% tap gold tersebut.
 ## 1.2 Project Scope
 Pada Incremental Game ini akan diimplementasikan fitur-fitur sebagai berikut:
-
-> Mendapat gold dari tap mouse / touch
-> Mendapat gold pasif
-> Visualisasi text gold yang didapat dari tap
-> Menampilkan resource pada interface
-> Animasi coin
-> Upgrade & unlock resource
-> Load save progress secara local
-> Load save progress dan analytics dengan cloud
+- Mendapat gold dari tap mouse / touch.
+- Mendapat gold pasif.
+- Visualisasi text gold yang didapat dari tap.
+- Menampilkan resource pada interface.
+- Animasi coin.
+- Upgrade & unlock resource.
+- Load save progress secara local.
+- Load save progress dan analytics dengan cloud.
 
 # 2. Technical Overview
 ## 2.1 Target System Requirements
