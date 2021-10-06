@@ -119,3 +119,4 @@ Solusi pertama dipilih karena Firebase adalah salah satu tempat penyimpanan yang
 # 4. Technical Design
 ## 4.1 Class Diagram
 Class diagram yang akan digunakan dalam game Incremental ini adalah sebagai berikut:
+![](https://github.com/nyarismati/IncrementalFirebase/blob/main/ActivityDiagram.png)
