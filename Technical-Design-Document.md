@@ -1,9 +1,9 @@
 # Content version history
-|     Time      |    Version    | Author  |                                  Changes                                       |
-| ------------- |---------------|---------|--------------------------------------------------------------------------------|
-| 10/4/2021     |      0.0      |   Adam  |  Initial document                                                              |
-| 10/5/2021     |      0.1      |   Adam  |  Penambahan fitur: Save progress game local                                    |
-| 10/5/2021     |      0.2      |   Adam  |  Penambahan fitur: Save progress dan analytics game dengan cloud firebase      |
+|      Time      |    Version    | Author  |                                  Changes                                       |
+| ---------------|---------------|---------|--------------------------------------------------------------------------------|
+| 11/09/2021     |      0.0      |   Adam  |  Initial document                                                              |
+| 02/10/2021     |      0.1      |   Adam  |  Penambahan fitur: Save progress game local                                    |
+| 03/10/2021     |      0.2      |   Adam  |  Penambahan fitur: Save progress dan analytics game dengan cloud firebase      |
 
 # Table of Content
 Table of content bisa dilihat pada bagian page di sebelah kanan layar wiki ini.
@@ -123,3 +123,20 @@ Class diagram yang akan digunakan dalam game Incremental ini adalah sebagai beri
 ## 4.2 Activity Diagram
 Activity diagram untuk menggambarkan flow dari game Incremental ini adalah sebagai berikut:
 ![](https://github.com/nyarismati/IncrementalFirebase/blob/main/ActivityDiagram.png)
+
+# 5. Administrative Data
+## 5.1 Firebase
+|           Item         |                  Value                     |
+| -----------------------|--------------------------------------------|
+| Email used             | kwolkwolfski22@gmail.com                   |
+| Password               | *********                                  |
+| Project number	 | 658475549300                               |
+| Project id             | dilo---incremental-game-c526b              |
+| Storage Bucket         | dilo---incremental-game-c526b.appspot.com  |
+| Package name           | com.dilo.incrementalgame                   |
+
+# 6. Reusable Codes
+Tidak code yang reusable pada project ini untuk sementara.
+
+# 7. Other Notes
+Tidak ada notes lainnya untuk permainan ini sementara.
