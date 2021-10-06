@@ -33,3 +33,19 @@ Platform/OS: Android Minimum 4.1 API Level 16 RAM: 512MB
 | Programmer    | Java SDK    | jdk_v1.8.0 and jre_v1.8.0 |
 | Programmer    | Unity       | Version 2018.3.3f1        |
 | Programmer    | Android SDK | Version API 30            |
+### 2.3 Engines & Middleware
+Game ini akan dibuat menggunakan game engine Unity dengan workspace 2D. Sehingga semua UI dan gameobject yang ada berasal dari Unity.
+### 2.4 File Format
+|     Type      |   Format    |           Description             |
+| --------------|-------------|-----------------------------------|
+| Sprites       | .png        | Image/picture in game             |
+| Code Script   | .cs         | Game script                       |
+| Game Scene    | .unity      | Game scene to store game object   |
+### 2.5 Technical Code
+|             -         |            -          |
+| ----------------------|-----------------------|
+| Platform              | Android phone/mobile  |
+| Programming language  | C#                    |
+
+
+
