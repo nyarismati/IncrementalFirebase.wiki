@@ -7,3 +7,7 @@
 
 # Table of Content
 Table of content bisa dilihat pada bagian page di sebelah kanan layar wiki ini.
+
+# 1. Introduction
+Incremental game adalah sebuah game clicker incremental, dimana player dibisa menekan layar untuk mendapatkan gold, serta mengupgrade dan unlock resource-resource yang bisa menaikkan pemasukan gold. Game ini akan mengimplementasikan perhitungan matematis didalamnya untuk menghitung gold yang didapatkan oleh player, serta implementasi Firebase untuk menyimpan progress dan analytics ke cloud.
+#### 1.1 Purpose & Objective
